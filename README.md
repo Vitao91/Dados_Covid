@@ -18,3 +18,10 @@ Aplicar conhecimentos de desenvolvimento em Python, manipulação de dados e ló
 Victor Antônio Campos Flores
 
 LinkedIn: www.linkedin.com/in/victor-antonio-campos-flores-21860b302
+
+Competências Aplicadas
+Python
+Manipulação de Dados
+Análise de Dados
+Estruturas de Dados
+Lógica de Programação
